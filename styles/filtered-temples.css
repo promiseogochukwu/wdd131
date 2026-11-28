@@ -1,0 +1,56 @@
+/* Filtered Temples - temple cards (keeps temples.css colours / header / footer untouched) */
+.album {
+  grid-template-columns: 1fr;
+}
+
+.temple-card {
+  background: #f2f2f2;
+  border: 1px solid #ddd;
+  padding: 1.25rem 1rem 1rem;
+  text-align: center;
+}
+
+.temple-card h2 {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: 1.5rem;
+  color: #000;
+  margin-bottom: 0.75rem;
+}
+
+.temple-card p {
+  margin: 0.1rem 0;
+  font-size: 0.95rem;
+}
+
+.temple-card .label {
+  color: #3b0a54;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.temple-card img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 8 / 5;
+  object-fit: cover;
+  display: block;
+  margin-top: 1rem;
+  border: 1px solid #ddd;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+@media screen and (min-width: 640px) {
+  .album {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media screen and (min-width: 1000px) {
+  .album {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  main {
+    max-width: 1200px;
+  }
+}
