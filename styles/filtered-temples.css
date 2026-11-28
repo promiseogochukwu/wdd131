@@ -1,11 +1,9 @@
 /* Filtered Temples - temple cards (keeps temples.css colours / header / footer untouched) */
-.album {
-  grid-template-columns: 1fr;
-}
-
+/* NOTE: .album base layout (1 column) already comes from styles/temples.css, */
+/* so it is NOT repeated here. Only the wider-screen overrides are below. */
 .temple-card {
   background: #f2f2f2;
-  border: 1px solid #ddd;
+  border: 1px solid #dddddd;
   padding: 1.25rem 1rem 1rem;
   text-align: center;
 }
@@ -13,7 +11,7 @@
 .temple-card h2 {
   font-family: 'Playfair Display', Georgia, serif;
   font-size: 1.5rem;
-  color: #000;
+  color: #000000;
   margin-bottom: 0.75rem;
 }
 
@@ -36,8 +34,8 @@
   object-fit: cover;
   display: block;
   margin-top: 1rem;
-  border: 1px solid #ddd;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  border: 1px solid #dddddd;
+  box-shadow: 0 2px 8px #00000033;
 }
 
 @media screen and (min-width: 640px) {
